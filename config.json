@@ -1,0 +1,55 @@
+{
+  "mirrors": {
+    "primary": "https://annas-archive.li",
+    "alternatives": [
+      "https://annas-archive.se",
+      "https://annas-archive.gs"
+    ],
+    "note": "Mirrors may change due to legal challenges. Update as needed."
+  },
+  "search": {
+    "default_results_per_page": 50,
+    "supported_content_types": [
+      "book_nonfiction",
+      "book_fiction",
+      "journal_article",
+      "standards_document",
+      "magazine"
+    ],
+    "supported_languages": [
+      "en",
+      "es",
+      "fr",
+      "de",
+      "ru",
+      "zh",
+      "_empty"
+    ]
+  },
+  "download": {
+    "preferred_sources": [
+      "libgen",
+      "scihub"
+    ],
+    "timeout_seconds": 30,
+    "max_retries": 3,
+    "retry_delay_seconds": 2,
+    "default_download_path": "./downloads"
+  },
+  "rate_limiting": {
+    "enabled": true,
+    "min_delay_between_requests": 1.5,
+    "max_delay_between_requests": 3.0,
+    "note": "Random delay between min and max to appear more human-like"
+  },
+  "user_agent": {
+    "rotate": true,
+    "custom_agent": null,
+    "note": "If custom_agent is null, fake-useragent will be used"
+  },
+  "output": {
+    "verbose": false,
+    "show_progress_bar": true,
+    "log_file": null
+  }
+}
